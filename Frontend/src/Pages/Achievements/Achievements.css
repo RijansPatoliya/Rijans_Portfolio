@@ -1,236 +1,114 @@
 .achievements-section {
-  padding: 120px 20px;
-  color: #ffffff;
-  position: relative;
-  overflow: hidden;
-}
-
-.achievements-container {
-  max-width: 1280px;
-  margin: 0 auto;
-}
-
-.achievements-header {
-  text-align: center;
-  margin-bottom: 60px;
-  position: relative;
-  z-index: 1;
-}
-
-.achievements-title {
-  font-size: 3rem;
-  font-weight: 800;
-  margin-bottom: 15px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 20px;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  background: linear-gradient(to right, #FFD700, #FFFFFF);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.trophy-icon {
-  color: #FFD700;
-  animation: trophy-glow 2s ease-in-out infinite alternate;
-  filter: drop-shadow(0 0 12px rgba(255, 215, 0, 0.6));
-  width: 1.2em;
-  height: 1.2em;
-}
-
-@keyframes trophy-glow {
-  from {
-    transform: scale(1) rotate(0deg);
-    filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.6));
-  }
-  to {
-    transform: scale(1.15) rotate(5deg);
-    filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.9));
-  }
-}
-
-.achievements-subtitle {
-  font-size: 1.1rem;
-  color: #d1d5db;
-  letter-spacing: 1.2px;
-  margin-top: 15px;
-  font-style: italic;
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
+  padding: calc(var(--nav-height) + clamp(2rem, 5vw, 3.5rem)) 0 clamp(4rem, 8vw, 6rem);
 }
 
 .achievements-grid {
   display: grid;
-  grid-template-columns: repeat(1, 1fr);
-  gap: 30px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
 }
 
 .achievement-card {
-  border: 0.7px solid rgb(193, 191, 191);
-  border-radius: 16px;
-  padding: 20px;
-  width: 19em;
-  height: 100%;
+  width: 100%;
   display: flex;
   flex-direction: column;
-  transition: all 0.4s ease;
-  position: relative;
-  overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  padding: 1.45rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .achievement-card:hover {
-  transform: translateY(-10px) scale(1.02);
-  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
-}
-
-.achievement-card:before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 4px;
-  height: 0;
-  background: linear-gradient(to bottom, #416649, #FF6B6B);
-  transition: height 0.4s ease;
-}
-
-.achievement-card:hover:before {
-  height: 100%;
+  transform: translateY(-4px);
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-md);
 }
 
 .achievement-logo-container {
   display: flex;
-  justify-content: center;
   align-items: center;
-  height: 140px;
-  margin-bottom: 25px;
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 12px;
-  padding: 10px;
+  justify-content: center;
+  height: 112px;
+  border-radius: var(--radius-md);
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 255, 255, 0.16) 0%,
+    rgba(255, 255, 255, 0.04) 75%
+  );
+  border: 1px solid var(--border-subtle);
+  padding: 1rem;
+  margin-bottom: 1.25rem;
 }
 
 .achievement-logo {
-  max-width: 110px;
-  max-height: 110px;
+  max-width: 76px;
+  max-height: 76px;
+  width: auto;
+  height: auto;
   object-fit: contain;
-  transition: transform 0.4s ease;
-  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+  transition: transform 0.3s ease;
 }
 
 .achievement-card:hover .achievement-logo {
-  transform: scale(1.1) rotate(3deg);
+  transform: scale(1.06);
+}
+
+.achievement-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .achievement-card-title {
-  font-size: 1.5rem;
+  margin: 0 0 0.7rem;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
   font-weight: 700;
-  text-align: center;
-  margin-bottom: 20px;
-  min-height: 70px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
+  line-height: 1.35;
+  color: var(--text-primary);
 }
 
 .achievement-card-description {
-  font-size: 1rem;
-  color: #d1d5db;
-  line-height: 1.6;
-  text-align: center;
-  flex-grow: 1;
-  margin-bottom: 25px;
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.achievement-footer {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
 }
 
 .certification-badge {
-  border: 1px solid rgb(205, 203, 203);
-  color: white;
-  padding: 8px 20px;
-  border-radius: 25px;
-  font-size: 0.9rem;
-  font-weight: 600;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
-  align-self: center;
-  transition: all 0.3s ease;
-  cursor: pointer;
+  gap: 0.45rem;
+  padding: 0.32rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-bright);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
 }
 
-.certification-badge .trophy-icon {
-  animation: badge-trophy-spin 2s linear infinite;
-}
-
-.trophy-image{
-width: 1em;
-height: 1em;
-margin: 0 0.05em 0 0.1em;
-vertical-align: -0.1em;
-}
-
-@keyframes badge-trophy-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-.achievement-card:hover .certification-badge {
-  transform: scale(1.05);
-}
-
-/* Responsive */
-@media (min-width: 768px) {
+@media (max-width: 1024px) {
   .achievements-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .achievements-title {
-    font-size: 2.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (min-width: 1024px) {
+@media (max-width: 640px) {
   .achievements-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (min-width: 1200px) {
-  .achievements-grid {
-    grid-template-columns: repeat(4, 1fr);
-  }
-}
-
-@media (max-width: 768px) {
-  .achievements-title {
-    font-size: 2.2rem;
-    flex-direction: column;
-    gap: 10px;
+    grid-template-columns: 1fr;
   }
 
-  .achievements-subtitle {
-    font-size: 0.95rem;
-  }
-
-  .achievement-card-title {
-    font-size: 1.3rem;
-    min-height: 60px;
-  }
-
-  .achievement-card-description {
-    font-size: 0.95rem;
-  }
-
-  .achievement-logo-container {
-    height: 120px;
-  }
-
-  .achievement-logo {
-    max-width: 90px;
-    max-height: 90px;
+  .achievement-card {
+    padding: 1.2rem;
   }
 }

@@ -1,6 +1,88 @@
-.s path {
-    stroke: white;
-    stroke-width:10px;
-    fill: none;
+.specimen-canvas {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-color: #09080a;
+  overflow: hidden;
+  padding: 0;
+}
+
+.specimen-top-bar {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.95rem;
+  right: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.specimen-tag {
+  color: var(--accent);
+}
+
+.specimen-svg-anchor {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 1.65rem 0.6rem 0;
+}
+
+.svg-portrait-art {
+  width: 100%;
+  max-width: 310px;
+  height: auto;
+  max-height: 410px;
+  aspect-ratio: 300 / 412;
+  display: block;
+}
+
+.svg-portrait-art path {
+  stroke: #efe2e6;
+  stroke-width: 10px;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 960px) {
+  .specimen-canvas {
+    min-height: 295px;
   }
 
+  .specimen-svg-anchor {
+    padding: 1.85rem 0.75rem 0;
+  }
+
+  .svg-portrait-art {
+    max-width: 245px;
+    max-height: 325px;
+  }
+}
+
+@media (max-width: 480px) {
+  .specimen-canvas {
+    min-height: 265px;
+  }
+
+  .specimen-coords {
+    display: none;
+  }
+
+  .svg-portrait-art {
+    max-width: 215px;
+    max-height: 280px;
+  }
+}

@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Signature Belt Shop storefront preview">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111018" />
+      <stop offset="100%" stop-color="#1c0b12" />
+    </linearGradient>
+    <linearGradient id="store-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b0710" />
+      <stop offset="100%" stop-color="#440d19" />
+    </linearGradient>
+    <linearGradient id="gold-btn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8c35a" />
+      <stop offset="100%" stop-color="#c99c2e" />
+    </linearGradient>
+    <linearGradient id="leather-tan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e5a2b" />
+      <stop offset="100%" stop-color="#5c2d10" />
+    </linearGradient>
+    <linearGradient id="leather-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a2c1d" />
+      <stop offset="100%" stop-color="#24140d" />
+    </linearGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="800" height="500" fill="url(#bg-grad)" />
+  <circle cx="650" cy="80" r="180" fill="#10b981" fill-opacity="0.06" />
+  <circle cx="140" cy="430" r="200" fill="#d4af37" fill-opacity="0.06" />
+
+  <!-- Top Context Bar -->
+  <rect x="24" y="16" width="215" height="24" rx="12" fill="#16161d" stroke="#2c2c38" stroke-width="1" />
+  <circle cx="38" cy="28" r="4" fill="#34d399" />
+  <text x="48" y="32" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#e4e4e7">Signature Belt Shop · Live</text>
+
+  <rect x="520" y="16" width="126" height="24" rx="6" fill="#2e2112" stroke="#b98e35" stroke-opacity="0.55" stroke-width="1" />
+  <text x="583" y="31.5" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#f3d37a">Full-Stack E-Commerce</text>
+
+  <rect x="654" y="16" width="122" height="24" rx="6" fill="#16161d" stroke="#30303c" stroke-width="1" />
+  <text x="715" y="31.5" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="9.5" font-weight="500" fill="#d4d4d8">Store API + Shiprocket</text>
+
+  <!-- Desktop Browser Frame -->
+  <g filter="url(#card-shadow)">
+    <rect x="24" y="50" width="582" height="424" rx="12" fill="url(#store-bg)" stroke="#4c232d" stroke-width="1.2" />
+    <!-- Browser Chrome -->
+    <path d="M24 62 Q24 50 36 50 H594 Q606 50 606 62 V74 H24 Z" fill="#18181f" />
+    <circle cx="42" cy="62" r="4" fill="#ef4444" />
+    <circle cx="55" cy="62" r="4" fill="#f59e0b" />
+    <circle cx="68" cy="62" r="4" fill="#10b981" />
+    <rect x="190" y="54.5" width="230" height="15" rx="7.5" fill="#272732" />
+    <text x="305" y="65" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#a1a1aa">https://signaturebeltshop.com</text>
+
+    <!-- Announcement Strip -->
+    <rect x="24" y="74" width="582" height="18" fill="#1b050a" />
+    <text x="315" y="86" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.5" letter-spacing="0.7" fill="#f3d37a">FREE SHIPPING ACROSS INDIA · PHONEPE UPI &amp; COD · 3-4 DAY EASY EXCHANGE</text>
+
+    <!-- Store Navbar -->
+    <line x1="24" y1="122" x2="606" y2="122" stroke="#6b2533" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="46" cy="107" r="10" fill="#7c192a" stroke="#d4af37" stroke-width="1" />
+    <text x="46" y="110.5" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-style="italic" font-weight="700" fill="#f5d87d">S</text>
+    <text x="64" y="106" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#ffffff">Signature Belt Shop</text>
+    <text x="64" y="116" font-family="Inter, sans-serif" font-size="6.8" letter-spacing="0.9" fill="#d6b472">SIGNATURE &amp; SONS · AHMEDABAD</text>
+
+    <text x="245" y="109" font-family="Inter, sans-serif" font-size="8.5" fill="#f4e6e9">Shop Belts</text>
+    <text x="305" y="109" font-family="Inter, sans-serif" font-size="8.5" fill="#f4e6e9">Wallets</text>
+    <text x="352" y="109" font-family="Inter, sans-serif" font-size="8.5" fill="#f4e6e9">Office Bags</text>
+    <text x="415" y="109" font-family="Inter, sans-serif" font-size="8.5" fill="#f4e6e9">Track Order</text>
+    <rect x="492" y="98" width="52" height="18" rx="4" fill="url(#gold-btn)" />
+    <text x="518" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#231207">Bag (2)</text>
+
+    <!-- Store Hero Left -->
+    <text x="42" y="146" font-family="Inter, sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.2" fill="#e6bf54">GENUINE LEATHER CRAFTSMANSHIP</text>
+    <text x="42" y="170" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#ffffff">Luxury Leather Belts,</text>
+    <text x="42" y="194" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#ffffff">Wallets &amp; Bags</text>
+    <text x="42" y="214" font-family="Inter, sans-serif" font-size="8.5" fill="#e5d0d5">Mobile-first D2C storefront engineered with instant Store API cart sync,</text>
+    <text x="42" y="227" font-family="Inter, sans-serif" font-size="8.5" fill="#e5d0d5">PhonePe UPI checkout, dynamic swatches, and Shiprocket GST sync.</text>
+
+    <rect x="42" y="242" width="108" height="24" rx="4" fill="url(#gold-btn)" />
+    <text x="96" y="257" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#231207">EXPLORE COLLECTION</text>
+    <rect x="158" y="242" width="84" height="24" rx="4" fill="none" stroke="#d4af37" stroke-opacity="0.7" stroke-width="1" />
+    <text x="200" y="257" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#f5d87d">TRACK ORDER</text>
+
+    <!-- Store Hero Featured Belt Card -->
+    <rect x="330" y="138" width="210" height="126" rx="8" fill="#1e0b0f" stroke="#7a4c2d" stroke-opacity="0.75" stroke-width="1" />
+    <ellipse cx="435" cy="196" rx="54" ry="38" fill="url(#leather-tan)" stroke="#c78349" stroke-width="2" />
+    <ellipse cx="435" cy="196" rx="34" ry="22" fill="#220d11" stroke="#b9783f" stroke-width="1.5" />
+    <rect x="386" y="206" width="38" height="16" rx="3" fill="#d4d4d8" stroke="#71717a" stroke-width="1.2" />
+    <rect x="342" y="240" width="136" height="16" rx="8" fill="#120709" fill-opacity="0.85" />
+    <text x="410" y="251" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.5" font-weight="600" fill="#f3d37a">Featured · Braided Series</text>
+
+    <!-- Featured Catalog Header -->
+    <text x="42" y="294" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#ffffff">Featured Storefront Catalog</text>
+    <text x="405" y="294" font-family="Inter, sans-serif" font-size="8" fill="#e6bf54">139+ Active SKUs · Variant Swatches</text>
+
+    <!-- Product Card 1 -->
+    <rect x="42" y="306" width="160" height="152" rx="8" fill="#3a0f18" stroke="#6c2c38" stroke-width="1" />
+    <rect x="49" y="313" width="146" height="90" rx="6" fill="#f4f4f5" />
+    <ellipse cx="122" cy="358" rx="44" ry="28" fill="url(#leather-tan)" stroke="#5b2b10" stroke-width="1.5" />
+    <ellipse cx="122" cy="358" rx="26" ry="15" fill="#f4f4f5" />
+    <rect x="78" y="362" width="22" height="13" rx="2" fill="#27272a" />
+    <rect x="54" y="318" width="42" height="14" rx="3" fill="#dc2626" />
+    <text x="75" y="328" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.5" font-weight="700" fill="#ffffff">60% OFF</text>
+    <text x="50" y="420" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#ffffff">Frankfurt Leather Belt</text>
+    <text x="50" y="436" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#f3d37a">₹799</text>
+    <text x="76" y="436" font-family="Inter, sans-serif" font-size="8" fill="#a1a1aa" text-decoration="line-through">₹1,999</text>
+    <circle cx="164" cy="433" r="4" fill="#9e5a2b" stroke="#fff" stroke-width="0.8" />
+    <circle cx="176" cy="433" r="4" fill="#18181b" stroke="#71717a" stroke-width="0.8" />
+    <circle cx="188" cy="433" r="4" fill="#52525b" stroke="#71717a" stroke-width="0.8" />
+
+    <!-- Product Card 2 -->
+    <rect x="214" y="306" width="160" height="152" rx="8" fill="#3a0f18" stroke="#6c2c38" stroke-width="1" />
+    <rect x="221" y="313" width="146" height="90" rx="6" fill="#2a1614" />
+    <rect x="256" y="330" width="76" height="58" rx="6" fill="url(#leather-dark)" stroke="#7a4c32" stroke-width="1.2" />
+    <circle cx="312" cy="359" r="4" fill="#d4af37" />
+    <rect x="226" y="318" width="42" height="14" rx="3" fill="#dc2626" />
+    <text x="247" y="328" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.5" font-weight="700" fill="#ffffff">50% OFF</text>
+    <text x="222" y="420" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#ffffff">Signature Snap Wallet</text>
+    <text x="222" y="436" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#f3d37a">₹599</text>
+    <text x="248" y="436" font-family="Inter, sans-serif" font-size="8" fill="#a1a1aa" text-decoration="line-through">₹1,199</text>
+    <circle cx="336" cy="433" r="4" fill="#4a2c1d" stroke="#fff" stroke-width="0.8" />
+    <circle cx="348" cy="433" r="4" fill="#18181b" stroke="#71717a" stroke-width="0.8" />
+    <circle cx="360" cy="433" r="4" fill="#10b981" stroke="#71717a" stroke-width="0.8" />
+
+    <!-- Product Card 3 -->
+    <rect x="386" y="306" width="160" height="152" rx="8" fill="#3a0f18" stroke="#6c2c38" stroke-width="1" />
+    <rect x="393" y="313" width="146" height="90" rx="6" fill="#f4f4f5" />
+    <rect x="424" y="334" width="84" height="54" rx="6" fill="url(#leather-dark)" stroke="#3f2518" stroke-width="1.2" />
+    <path d="M452 334 C452 322 480 322 480 334" fill="none" stroke="#3f2518" stroke-width="3" />
+    <rect x="398" y="318" width="42" height="14" rx="3" fill="#dc2626" />
+    <text x="419" y="328" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.5" font-weight="700" fill="#ffffff">50% OFF</text>
+    <text x="394" y="420" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#ffffff">Executive Office Bag</text>
+    <text x="394" y="436" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#f3d37a">₹2,999</text>
+    <text x="429" y="436" font-family="Inter, sans-serif" font-size="8" fill="#a1a1aa" text-decoration="line-through">₹5,999</text>
+  </g>
+
+  <!-- Mobile Cart Drawer Overlay -->
+  <g filter="url(#card-shadow)">
+    <rect x="560" y="64" width="216" height="414" rx="22" fill="#2c0911" stroke="#3b4252" stroke-width="3" />
+    <rect x="572" y="76" width="192" height="390" rx="14" fill="#28070f" />
+
+    <!-- Cart Header -->
+    <text x="582" y="100" font-family="Georgia, serif" font-size="11.5" font-weight="700" fill="#ffffff">Your Bag (2)</text>
+    <rect x="676" y="88" width="78" height="17" rx="5" fill="#4f1521" stroke="#b98e35" stroke-opacity="0.6" stroke-width="0.8" />
+    <text x="715" y="99.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.5" font-weight="600" fill="#f3d37a">AJAX Store API</text>
+    <line x1="572" y1="112" x2="764" y2="112" stroke="#6c2c38" stroke-opacity="0.6" stroke-width="1" />
+
+    <!-- Cart Item 1 -->
+    <rect x="582" y="122" width="172" height="58" rx="8" fill="#3a0f18" stroke="#6c2c38" stroke-width="0.9" />
+    <rect x="590" y="131" width="38" height="40" rx="5" fill="#1e0b0f" />
+    <circle cx="609" cy="151" r="11" fill="url(#leather-tan)" />
+    <text x="635" y="137" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#ffffff">Stretch Braided Belt</text>
+    <text x="635" y="149" font-family="Inter, sans-serif" font-size="7.2" fill="#d4d4d8">Cognac Tan · HSN 4203</text>
+    <rect x="635" y="156" width="44" height="16" rx="4" fill="#23070d" stroke="#713845" stroke-width="0.8" />
+    <text x="657" y="167" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#ffffff">-  1  +</text>
+    <text x="746" y="167" text-anchor="end" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#f3d37a">₹850</text>
+
+    <!-- Cart Item 2 -->
+    <rect x="582" y="188" width="172" height="58" rx="8" fill="#3a0f18" stroke="#6c2c38" stroke-width="0.9" />
+    <rect x="590" y="197" width="38" height="40" rx="5" fill="#1e0b0f" />
+    <rect x="598" y="206" width="22" height="22" rx="3" fill="url(#leather-dark)" />
+    <text x="635" y="203" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="#ffffff">Signature Snap Wallet</text>
+    <text x="635" y="215" font-family="Inter, sans-serif" font-size="7.2" fill="#d4d4d8">Dark Brown · HSN 4202</text>
+    <rect x="635" y="222" width="44" height="16" rx="4" fill="#23070d" stroke="#713845" stroke-width="0.8" />
+    <text x="657" y="233" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="#ffffff">-  1  +</text>
+    <text x="746" y="233" text-anchor="end" font-family="Inter, sans-serif" font-size="9" font-weight="700" fill="#f3d37a">₹599</text>
+
+    <!-- Integrations Box -->
+    <rect x="582" y="256" width="172" height="78" rx="8" fill="#330d15" stroke="#b98e35" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="591" y="273" font-family="Inter, sans-serif" font-size="8" font-weight="700" fill="#f3d37a">Automated Backend Sync</text>
+    <text x="591" y="289" font-family="Inter, sans-serif" font-size="7.3" fill="#f4e6e9">• PhonePe UPI &amp; COD Checkout</text>
+    <text x="591" y="303" font-family="Inter, sans-serif" font-size="7.3" fill="#f4e6e9">• Shiprocket AWB &amp; GST Invoice</text>
+    <text x="591" y="317" font-family="Inter, sans-serif" font-size="7.3" fill="#f4e6e9">• Self-Serve Track &amp; Exchange</text>
+
+    <!-- Summary & Checkout CTA -->
+    <line x1="582" y1="352" x2="754" y2="352" stroke="#6c2c38" stroke-opacity="0.6" stroke-width="1" />
+    <text x="582" y="369" font-family="Inter, sans-serif" font-size="8" fill="#d4d4d8">Shipping (India)</text>
+    <text x="754" y="369" text-anchor="end" font-family="Inter, sans-serif" font-size="8" font-weight="700" fill="#34d399">FREE</text>
+    <text x="582" y="384" font-family="Inter, sans-serif" font-size="8" fill="#d4d4d8">GST (HSN 4202/4203)</text>
+    <text x="754" y="384" text-anchor="end" font-family="Inter, sans-serif" font-size="8" fill="#e4e4e7">Included</text>
+    <text x="582" y="405" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#ffffff">Subtotal</text>
+    <text x="754" y="405" text-anchor="end" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#f3d37a">₹1,449.00</text>
+
+    <rect x="582" y="416" width="172" height="28" rx="6" fill="url(#gold-btn)" />
+    <text x="668" y="433" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#231207">PROCEED TO CHECKOUT</text>
+    <text x="668" y="456" text-anchor="middle" font-family="Inter, sans-serif" font-size="7" fill="#a1a1aa">PhonePe / UPI  ·  COD  ·  100% Secure</text>
+  </g>
+</svg>

@@ -1,3 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 100 100" fill="#34495e">
-  <path d="M30 15 L55 15 C70 15 80 30 55 45 L80 80 L65 80 L45 55 L30 80 L15 80 L40 45 L15 15 Z"></path>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="rose-fav-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5eff1" />
+      <stop offset="100%" stop-color="#d4b0b9" />
+    </linearGradient>
+    <linearGradient id="rose-fav-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c998a4" />
+      <stop offset="100%" stop-color="#ead6db" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#060607" />
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#c998a4" stroke-opacity="0.35" stroke-width="1.5" />
+  <path
+    d="M20 45 C22 33 25 23 28 17 C24 18 19 21 17 24 M26 18 C35 15 44 17 44 24 C44 30 35 34 27 34 C33 36 39 43 45 46"
+    fill="none"
+    stroke="url(#rose-fav-grad)"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M16 51 C26 48.5 39 48.5 48 50.5"
+    fill="none"
+    stroke="url(#rose-fav-stroke)"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
 </svg>

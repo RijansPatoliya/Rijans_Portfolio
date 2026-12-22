@@ -1,85 +1,147 @@
 import React from 'react';
 import './About.css';
-import { FaTwitter, FaInstagram, FaLinkedin, FaDownload } from 'react-icons/fa';
+import { FaDownload } from 'react-icons/fa';
 import { motion } from 'framer-motion';
-import myPhoto from "../../assets/myPhoto.jpg";
+
+const aboutCells = [
+  {
+    index: '01',
+    label: 'FOCUS',
+    value: 'Frontend & Backend Architecture',
+  },
+  {
+    index: '02',
+    label: 'CORE STACK',
+    value: 'React, Next.js, Node.js & SQL',
+  },
+  {
+    index: '03',
+    label: 'LOCATION',
+    value: 'Ahmedabad, Gujarat, India',
+  },
+  {
+    index: '04',
+    label: 'EMAIL',
+    value: 'rijans.patoliya.cg@gmail.com',
+    href: 'mailto:rijans.patoliya.cg@gmail.com',
+  },
+];
 
 const About = () => {
   return (
-    <section className="portfolio-about-section">
-      <div className="portfolio-about-container">
-        {/* Left Side: Image with Diagonal Lines */}
-        <motion.div
-          className="portfolio-image-wrapper"
-          initial={{ opacity: 0, x: -50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8 }}
-        >
-          <div className="portfolio-image-container">
-            <img
-              src={myPhoto}
-              alt="Profile"
-              className="portfolio-profile-image"
-            />
-            {/* Diagonal Lines Overlay */}
-            <div className="diagonal-overlay">
-              <div className="diagonal-line diagonal-line-1"></div>
-              <div className="diagonal-line diagonal-line-2"></div>
-              <div className="diagonal-line diagonal-line-3"></div>
-              <div className="diagonal-line diagonal-line-4"></div>
-            </div>
-          </div>
-        </motion.div>
+    <section className="about-section" id="about">
+      <div className="container">
+        <div className="editorial-section-bar">
+          <span className="editorial-index">01 / ABOUT</span>
+          <h2 className="editorial-bar-title">
+            Engineering with <em className="editorial-serif">clarity</em> &amp; precision.
+          </h2>
+        </div>
 
-        {/* Right Side: Content */}
-        <motion.div
-          className="portfolio-content-wrapper"
-          initial={{ opacity: 0, x: 50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-        >
-          <h2 className="portfolio-subheading">Who Am I?</h2>
-         <h1 className="portfolio-heading">
-          I'm Rijans Patoliya, full-stack web developer.
-</h1>
-<p className="portfolio-description">
-          Second-year B.Tech student who loves building web applications. I work on both frontend and backend to create apps that are fast and user-friendly. I write clean code and focus on making things better every day. Let's build something awesome together.
-</p>
+        <div className="about-frame">
+          <motion.div
+            className="about-summary-col"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.45 }}
+          >
+            <div className="about-blush-header">
+              <span className="about-blush-kicker">PROFILE / WHO I AM</span>
+              <h3 className="about-blush-title">
+                Rijans Patoliya — Full-Stack Web Developer
+              </h3>
+              <p className="about-blush-meta">
+                B.Tech Undergraduate · Ahmedabad, Gujarat, India
+              </p>
+            </div>
 
-          {/* Details Grid */}
-          <div className="portfolio-details-grid">
-            <div className="portfolio-detail-item">
-              <span className="portfolio-detail-label">Name:</span> Rijans Patoliya
+            <div className="about-blush-highlights">
+              <div className="about-highlight-row">
+                <span className="about-hl-num">07</span>
+                <span className="about-hl-label">Shipped Web Projects</span>
+              </div>
+              <div className="about-highlight-row">
+                <span className="about-hl-num">01</span>
+                <span className="about-hl-label">Live Production Client Store</span>
+              </div>
+              <div className="about-highlight-row">
+                <span className="about-hl-num">06</span>
+                <span className="about-hl-label">Cloud &amp; Web Certifications</span>
+              </div>
             </div>
-            <div className="portfolio-detail-item">
-              <span className="portfolio-detail-label">From:</span> Ahemdabad, Gujarat
+          </motion.div>
+
+          <motion.div
+            className="about-editorial-col"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.45, delay: 0.08 }}
+          >
+            <div className="about-bio-zone">
+              <h3 className="about-lead">
+                Building <em className="editorial-serif">fast, dependable</em> software from
+                interface to database.
+              </h3>
+              <p className="about-bio">
+                I&apos;m a B.Tech student based in Ahmedabad, Gujarat, focused on crafting responsive
+                React and Next.js interfaces backed by Node.js, Express, PostgreSQL, and MongoDB. I
+                care about clean architecture, reliable APIs, and shipping polished production work.
+              </p>
             </div>
-            <div className="portfolio-detail-item">
-              <span className="portfolio-detail-label">Email:</span>{' '}
-              <a href="mailto:your-email@example.com" className="portfolio-email-link">
-                rijans.patoliya.cg@gmail.com
+
+            <div className="about-spec-grid">
+              {aboutCells.map((cell) => (
+                <div className="about-spec-cell" key={cell.index}>
+                  <div className="about-spec-head">
+                    <span className="about-spec-index">{cell.index}</span>
+                    <span className="about-spec-label">{cell.label}</span>
+                  </div>
+                  {cell.href ? (
+                    <a href={cell.href} className="about-spec-link">
+                      {cell.value}
+                    </a>
+                  ) : (
+                    <span className="about-spec-value">{cell.value}</span>
+                  )}
+                </div>
+              ))}
+            </div>
+
+            <div className="about-actions-bar">
+              <a
+                href="https://drive.google.com/drive/folders/1zdPuWq96ijZxpByOiUjStc1ZczAsliGM"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-accent"
+              >
+                <FaDownload aria-hidden="true" />
+                <span>View Resume</span>
               </a>
+
+              <div className="about-secondary-links">
+                <a
+                  href="https://www.linkedin.com/in/rijans-patoliya/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-outline"
+                >
+                  <span>LinkedIn ↗</span>
+                </a>
+
+                <a
+                  href="https://github.com/RijansPatoliya"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-outline"
+                >
+                  <span>GitHub ↗</span>
+                </a>
+              </div>
             </div>
-          </div>
-
-          {/* Download CV and Social Links */}
-          <div className="portfolio-actions">
-  <a
-    href="https://drive.google.com/drive/folders/1zdPuWq96ijZxpByOiUjStc1ZczAsliGM"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="portfolio-download-btn"
-  >
-    <FaDownload className="portfolio-download-icon" /> SEE MY RESUME
-  </a>
-  <div className="portfolio-social-links">
-    <a href="https://www.linkedin.com/in/rijans-patoliya/" target="_blank" rel="noopener noreferrer">
-      <FaLinkedin className="portfolio-social-icon" />
-    </a>
-  </div>
-</div>
-
-        </motion.div>
+          </motion.div>
+        </div>
       </div>
     </section>
   );
